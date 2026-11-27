@@ -506,4 +506,56 @@
   \chemfig{CH_3-CH_3 \, \text{+} \, CH_3-C(=[2]O)-O^{\ominus}\,Mg^+Cl}
   \schemestop
 \end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{CH_3-C(=[2]O)-H}
+  \arrow{->[\ce{HCN \text{ or } H+/KCN}][HCN/KCN]}[,3]
+  \chemfig{CH_3-CH(-[2]OH)-CN}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{CH_3-C(=[2]O)-CH_3}
+  \arrow{->[\ce{HCN \text{ or } H+/KCN}][HCN/KCN]}[,3]
+  \chemfig{CH_3-C(-[2]OH)(-[-2]CN)-CH_3}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{CH_3-C(=[2]O)-H}
+  \arrow{->[\ce{\text{dil.} KOH}]}[,2]
+  \chemfig{CH_3-CH(-[2]OH)-CH_2-C(=[2]O)-H}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{CH_3-C(=[2]O)-CH_3}
+  \arrow{->[\ce{\text{dil.} NaOH}]}[,2]
+  \chemfig{CH_3-C(-[-2]CH_3)(-[2]OH)-CH_2-C(=[2]O)-CH_3}
+  \schemestop
+\end{align}
+
+% TODO: fix the delta sign
+\begin{align}
+  \schemestart
+  \chemfig{CH_3-CH_2-C(=[2]O)-CH_3}
+  \arrow{->[\ce{\text{dil.} NaOH}]}[,2]
+  \chemfig{CH_3-CH_2-C(-[2]OH)(-[-2]CH_3)-CH(-[-2]CH_3)-C(=[2]O)-CH_3}
+  \arrow{->[$\Delta$]}[-90,2]
+  \chemfig{CH_3-CH_2-C(-[-2]CH_3)=C(-[-2]CH_3)-C(=[2]O)-CH_3}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{CH_3-C(=[2]O)-CH_3}
+  \arrow{->[\ce{\text{dil.} NaOH}][$\Delta$]}[,2]
+  \chemfig{CH_3-C(-[-2]CH_3)=CH-C(=[2]O)-CH_3}
+  \schemestop
+\end{align}
+
 \end{document}
