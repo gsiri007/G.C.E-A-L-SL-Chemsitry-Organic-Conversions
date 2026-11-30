@@ -446,15 +446,13 @@
   \chemfig{CH_3-CH_2-C(-[-2]CH_3)(-[2]OH)-CH_2-CH_3}
   \schemestop
 \end{align}
-% TODO: fix this so that it comes above the (51)
 (\chemfig{CH_3-O^{\ominus} \, Mg^+Cl})
 
-% TODO: doubt - 52
 \begin{align}
   \schemestart
   \chemfig{[:90]**6(-(-Cl)-----)}
   \arrow{->[\chemfig{CH_3-MgCl}]}[,2]
-  ?
+  X
   \schemestop
 \end{align}
 
@@ -699,6 +697,76 @@
   \chemfig{CH_3-CH(-[2]OH)-C(=[2]O)-OH}
   \arrow{->[\ce{\text{conc.}H2SO4}][$\Delta$]}[,2]
   \chemfig{CH_2=CH-C(=[2]O)-OH}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{CH_3-C(=[2]O)-H}
+  \arrow{->[\ce{Zn(Hg)/\text{conc.}HCl}]}[,3]
+  \chemfig{CH_3-CH_3}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{CH_3-C(=[2]O)-CH_3}
+  \arrow{->[\ce{Zn(Hg)/\text{conc.}HCl}]}[,3]
+  \chemfig{CH_3-CH_2-CH_3}
+  \schemestop
+\end{align}
+
+* \ce{Zn(Hg)/conc.HCl} can only be used for aldehydes and ketones
+
+\begin{align}
+  \schemestart
+  \chemfig{[:90]**6(------)}
+  \arrow{->[\ce{Cl2\text{/}FeCl3}]}[,2]
+  \chemfig{[:90]**6(-(-Cl)-----)}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{[:90]**6(------)}
+  \arrow{->[\ce{Br2\text{/}Fe}]}[,2]
+  \chemfig{[:90]**6(-(-Br)-----)}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{[:90]**6(------)}
+  \arrow{->[\ce{CH3-Cl\text{/anh.}AlCl3}]}[,3]
+  \chemfig{[:90]**6(-(-CH_3)-----)}
+  \text{(toluene)}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{[:90]**6(------)}
+  \arrow{->[\ce{\chemfig{CH_3-C(=[2]O)-Cl}\text{/anh.}AlCl3}]}[,3]
+  \chemfig{[:90]**6(-(-C(=[2]O)-CH_3)-----)}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{[:90]**6(------)}
+  \arrow{->[\ce{\text{conc.}HNO3 / \text{conc.}H2SO4}]}[,3]
+  \chemfig{[:90]**6(-(-NO_2)-----)}
+  \schemestop
+  \text{(nitrobenzene)}
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{[:90]**6(-(-Cl)-----)}
+  \arrow{->[\ce{Mg} / \text{dry ether}]}[,2]
+  \chemfig{[:90]**6(-(-MgCl)-----)}
+  \arrow{->[\ce{D2O}]}[-90,2]
+  \chemfig{[:90]**6(-(-D)-----)}
   \schemestop
 \end{align}
 
