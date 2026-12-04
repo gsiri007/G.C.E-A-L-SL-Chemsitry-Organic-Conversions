@@ -1062,4 +1062,57 @@
   \schemestop
 \end{align}
 
+\begin{align}
+  \schemestart
+  \chemfig{CH_3-C(=[2]O)-O-CH_3}
+  \arrow{->[\ce{\text{1) }LiAlH4}][\ce{\text{2) }H2O}]}[,2]
+  \chemfig{CH_3-CH_2-OH}
+  +
+  \chemfig{CH_3-OH}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{CH_3-C(=[2]O)-Cl}
+  +
+  \chemfig{H_2N-CH_3}
+  \arrow{->[][]}[,2]
+  \chemfig{CH_3-C(=[2]O)-NH-CH_3}
+  \schemestop
+\end{align}
+
+% TODO: fix the horizontal alignment
+% same issue is present in 123 and 124
+\begin{align}
+  \scriptsize
+  \schemestart
+  \chemfig{CH_3-C(=[2]O)-Cl}
+  +
+  \chemfig{[:90]**6(----(-H_2N)--)} 
+  \arrow{->[][]}[,2]
+  \chemfig{CH_3-C(=[2]O)-NH-**6(------)}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{CH_3-C(=[2]O)-NH-CH_3}
+  \arrow{->[\ce{dil.NaOH}][$\Delta$]}[,2]
+  \chemfig{CH_3-C(=[2]O)-O^{-}Na^{+}}
+  +
+  \chemfig{CH_3-NH_2}
+  \schemestop
+\end{align}
+
+\begin{align}
+  \schemestart
+  \chemfig{CH_3-C(=[2]O)-NH-CH_3}
+  \arrow{->[\ce{dil.HCl}][$\Delta$]}[,2]
+  \chemfig{CH_3-C(=[2]O)-OH}
+  +
+  \chemfig{CH_3-NH_3^{+}Cl^{-}}
+  \schemestop
+\end{align}
+
 \end{document}
